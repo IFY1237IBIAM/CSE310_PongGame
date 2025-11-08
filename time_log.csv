@@ -1,0 +1,11 @@
+| Date       | Type of Work                | Brief Description                                      | Time Spent |
+| ---------- | --------------------------- | ------------------------------------------------------ | ---------- |
+| 2025-11-06 | Planning                    | Reviewed module requirements and game design approach  | 1 hour     |
+| 2025-11-06 | Research                    | Read Arcade documentation and tutorials                | 1.5 hours  |
+| 2025-11-07 | Implementation              | Created `Paddle` and `Ball` classes, tested drawing    | 2 hours    |
+| 2025-11-07 | Implementation              | Built `PongGame` class, setup window and main loop     | 2 hours    |
+| 2025-11-08 | Implementation              | Added collision logic, scoring system, and AI movement | 2.5 hours  |
+| 2025-11-08 | Troubleshooting / Debugging | Fixed `arcade.draw_rectangle` errors, tested gameplay  | 2 hours    |
+| 2025-11-08 | Implementation              | Added pause/restart controls, updated README.md        | 1.5 hours  |
+| 2025-11-08 | Documentation / Video       | Recorded gameplay video, added YouTube link to README  | 1.5 hours  |
+| 2025-11-08 | Review / Final Testing      | Final testing, verified all requirements are met       |            |
